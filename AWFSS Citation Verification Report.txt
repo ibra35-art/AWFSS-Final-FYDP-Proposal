@@ -1,0 +1,39 @@
+AWFSS FINAL FYDP PROPOSAL — CITATION VERIFICATION REPORT
+================================================================
+Document: C:\FYP GROUP 7\AWFSS Final FYDP Proposal.docx
+Reference entries found: 14
+Unique references: 14
+In-text citation instances (Sections 1-13): 79
+Unique citations used: 14
+Undefined citations (cited but not listed): none
+Uncited references (listed but never cited): none
+Duplicate reference entries: none
+Reference sequence A..N: PASS
+Citation letters outside A-N: none
+
+Per-reference citation map (sections):
+  [A]  count= 3  sections=2, 3, 5
+  [B]  count= 5  sections=2, 4, 5, 12
+  [C]  count= 5  sections=2, 3, 5
+  [D]  count= 5  sections=2, 5
+  [E]  count= 7  sections=2, 5, 12
+  [F]  count=14  sections=2, 3, 4, 5, 7, 11, 12, 13
+  [G]  count= 1  sections=2
+  [H]  count= 4  sections=2, 6, 7, 12
+  [I]  count=12  sections=2, 3, 4, 5, 12, 13
+  [J]  count= 7  sections=2, 5, 12
+  [K]  count= 3  sections=2, 3, 5
+  [L]  count= 4  sections=2, 5
+  [M]  count= 8  sections=2, 5, 12
+  [N]  count= 1  sections=2
+
+Residual checks:
+  stale_table11: clean
+  out_of_range_figure8: clean
+  out_of_range_table16: clean
+  placeholder_angle: clean
+  todo: clean
+  lorem: clean
+
+OVERALL RESULT: PASS
+Each [X] in the text resolves to exactly one reference entry, and every reference entry is cited.
